@@ -12,6 +12,10 @@ function MkRoids () {
         A = game.createSprite(randint(0, 4), randint(0, 4))
         A.set(LedSpriteProperty.Direction, randint(0, 359))
         Roids.push(A)
+    } else {
+        for (let A of Roids) {
+            A.set(LedSpriteProperty.Direction, randint(0, 359))
+        }
     }
 }
 input.onButtonPressed(Button.AB, function () {
